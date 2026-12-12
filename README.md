@@ -16,7 +16,7 @@ Con esos datos se construye un **avatar**: una figura humana que representa a la
 
 ## Cómo funciona
 
-La experiencia tiene dos fases y dura unos 3 minutos.
+La experiencia tiene dos fases y dura, aproximadamente, 3 minutos.
 
 1. **Inicio.** La persona presiona cualquier botón y se pone el sensor de pulso en el lóbulo de la oreja.
 2. **Fase 1 · Hábitos de salud.** Responde 9 preguntas de Sí / No con los botones. Mientras tanto se mide su pulso en reposo.
@@ -24,7 +24,7 @@ La experiencia tiene dos fases y dura unos 3 minutos.
 4. **Resultados.** Se muestra el avatar final, la comparación con una persona activa y visualizaciones de todo el grupo.
 5. **Registro.** La figura y los datos se guardan (sin nombres) y la instalación vuelve a empezar.
 
-## El lenguaje del avatar
+## Lenguaje del avatar
 
 Cada dato se transforma en una parte de la figura:
 
