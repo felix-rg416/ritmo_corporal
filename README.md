@@ -24,19 +24,6 @@ La experiencia tiene dos fases y dura unos 3 minutos.
 4. **Resultados.** Se muestra el avatar final, la comparación con una persona activa y visualizaciones de todo el grupo.
 5. **Registro.** La figura y los datos se guardan (sin nombres) y la instalación vuelve a empezar.
 
-```mermaid
-flowchart TD
-    A([Pantalla de inicio]) --> B[Presiona un botón<br/>y se pone el sensor]
-    B --> C[Fase 1: encuesta de hábitos<br/>9 preguntas Sí / No]
-    C --> D[Fase 2: juego de ritmo<br/>1 minuto presionando luces]
-    D --> E[Resultados<br/>avatar y comparación]
-    E --> F[(Registro)]
-    F --> A
-
-    S{{Sensor de pulso}} -.-> C
-    S -.-> D
-```
-
 ## El lenguaje del avatar
 
 Cada dato se transforma en una parte de la figura:
