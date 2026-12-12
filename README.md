@@ -2,9 +2,9 @@
 
 Proyecto de Taller de Visualización Interactiva · 2do semestre 2026 · Escuela de Diseño UDP
 
-Carla Pino · Félix Rodríguez · Belén Vélez
+**Estudiantes:** Carla Pino · Félix Rodríguez · Belén Vélez
 
-Equipo docente: Sergio Mora-Díaz · Guillermo Montecinos · Martín Ogueta
+**Equipo docente:** Sergio Mora-Díaz · Guillermo Montecinos · Martín Ogueta
 
 
 **¿En qué condición física se encuentra mi cuerpo actualmente con respecto a mis hábitos?**
