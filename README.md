@@ -6,8 +6,7 @@ Proyecto de Taller de Visualización Interactiva · 2do semestre 2026 · Escuela
 
 **Equipo docente:** Sergio Mora-Díaz · Guillermo Montecinos · Martín Ogueta
 
-
-**¿En qué condición física se encuentra mi cuerpo actualmente con respecto a mis hábitos?**
+## ¿En qué condición física se encuentra mi cuerpo actualmente con respecto a mis hábitos?
 
 Ritmo Corporal es una instalación interactiva de visualización de datos. A modo de videojuego, invita a las personas a tomar conciencia de su actividad física: contestan una encuesta sobre sus hábitos y hacen movimientos rítmicos y repetitivos presionando botones, mientras un sensor mide su frecuencia cardiaca.
 
