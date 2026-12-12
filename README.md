@@ -2,12 +2,11 @@
 
 Proyecto de Taller de Visualización Interactiva · 2do semestre 2026 · Escuela de Diseño UDP
 
-Carla Pino · Félix Rodríguez · Belén Vélez
+**Estudiantes:** Carla Pino · Félix Rodríguez · Belén Vélez
 
-Equipo docente: Sergio Mora-Díaz · Guillermo Montecinos · Martín Ogueta
+**Equipo docente:** Sergio Mora-Díaz · Guillermo Montecinos · Martín Ogueta
 
-
-**¿En qué condición física se encuentra mi cuerpo actualmente con respecto a mis hábitos?**
+## ¿En qué condición física se encuentra mi cuerpo actualmente con respecto a mis hábitos?
 
 Ritmo Corporal es una instalación interactiva de visualización de datos. A modo de videojuego, invita a las personas a tomar conciencia de su actividad física: contestan una encuesta sobre sus hábitos y hacen movimientos rítmicos y repetitivos presionando botones, mientras un sensor mide su frecuencia cardiaca.
 
@@ -24,19 +23,6 @@ La experiencia tiene dos fases y dura unos 3 minutos.
 3. **Fase 2 · Control físico.** Durante 1 minuto, los botones se van encendiendo y hay que presionarlos lo más rápido posible. La figura se va llenando según el puntaje y se mide cómo sube la frecuencia cardiaca.
 4. **Resultados.** Se muestra el avatar final, la comparación con una persona activa y visualizaciones de todo el grupo.
 5. **Registro.** La figura y los datos se guardan (sin nombres) y la instalación vuelve a empezar.
-
-```mermaid
-flowchart TD
-    A([Pantalla de inicio]) --> B[Presiona un botón<br/>y se pone el sensor]
-    B --> C[Fase 1: encuesta de hábitos<br/>9 preguntas Sí / No]
-    C --> D[Fase 2: juego de ritmo<br/>1 minuto presionando luces]
-    D --> E[Resultados<br/>avatar y comparación]
-    E --> F[(Registro)]
-    F --> A
-
-    S{{Sensor de pulso}} -.-> C
-    S -.-> D
-```
 
 ## El lenguaje del avatar
 
